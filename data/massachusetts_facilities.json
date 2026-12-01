@@ -5010,6 +5010,22 @@
     "reviews_link": null
   },
   {
+    "name": "Chit Chat Collaborative, LLC",
+    "care_type": "Speech pathologist",
+    "address": "In-home visits, Norwood, MA 02062",
+    "city": "Norwood",
+    "state": "Massachusetts",
+    "state_code": "MA",
+    "phone": "508-794-9092",
+    "website": "https://chitchatcollaborative.com/",
+    "rating": null,
+    "reviews": 0,
+    "recommended": false,
+    "place_id": null,
+    "reviews_link": null,
+    "claimed": true
+  },
+  {
     "name": "Trek Associates",
     "care_type": "Speech pathologist",
     "address": "90 Beech St, Palmer, MA 01069",

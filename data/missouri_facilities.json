@@ -45,6 +45,22 @@
     "reviews_link": null
   },
   {
+    "name": "Autism and Behavioral Spectrum - ABA Therapy in Chesterfield",
+    "care_type": "Speech pathologist",
+    "address": "14733 Clayton Rd, Ballwin, MO 63011",
+    "city": "Ballwin",
+    "state": "Missouri",
+    "state_code": "MO",
+    "phone": "314-339-7732",
+    "website": "https://www.abspectrum.org/chesterfield/",
+    "rating": 4.0,
+    "reviews": 59,
+    "recommended": true,
+    "claimed": true,
+    "place_id": "ChIJreveT47U2IcRHp5eyuyGL88",
+    "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJreveT47U2IcRHp5eyuyGL88&q=*&authuser=0&hl=en&gl=US"
+  },
+  {
     "name": "OnWords Speech Therapy",
     "care_type": "Speech pathologist",
     "address": "13610 Barrett Office Dr Suite 216, Ballwin, MO 63021",

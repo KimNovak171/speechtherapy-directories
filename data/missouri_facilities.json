@@ -3271,6 +3271,18 @@
     "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJ05c0WtUZwIcR5GELPuF5tDY&q=*&authuser=0&hl=en&gl=US"
   },
   {
+    "name": "Autism and Behavioral Spectrum - ABA Therapy in St. Peters",
+    "care_type": "Speech pathologist",
+    "address": "1421 Triad Center Dr, St. Peters, MO 63376",
+    "city": "St Peters",
+    "state": "Missouri",
+    "state_code": "MO",
+    "phone": "314-339-7732",
+    "website": "https://www.abspectrum.org/st-peters/",
+    "recommended": true,
+    "claimed": true
+  },
+  {
     "name": "Flourishing Kids Therapy and Lactation",
     "care_type": "Speech pathologist",
     "address": "1600 Heritage Landing SUITE 201, St Peters, MO 63303",
@@ -5069,6 +5081,18 @@
     "recommended": true,
     "place_id": "ChIJz3-O9pDL2IcR3ecJTtdRHo0",
     "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJz3-O9pDL2IcR3ecJTtdRHo0&q=*&authuser=0&hl=en&gl=US"
+  },
+  {
+    "name": "Autism and Behavioral Spectrum - ABA Therapy in Wright City",
+    "care_type": "Speech pathologist",
+    "address": "312 Warren Ave, Wright City, MO 63390",
+    "city": "Wright City",
+    "state": "Missouri",
+    "state_code": "MO",
+    "phone": "314-339-7732",
+    "website": "https://www.abspectrum.org/wright-city/",
+    "recommended": true,
+    "claimed": true
   },
   {
     "name": "Dalman Jacqueline",

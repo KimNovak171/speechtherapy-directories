@@ -3358,6 +3358,18 @@
     "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJsayd_7nX3ocR1MgwGiDJMnA&q=*&authuser=0&hl=en&gl=US"
   },
   {
+    "name": "Autism and Behavioral Spectrum - ABA Therapy in St. Louis",
+    "care_type": "Speech pathologist",
+    "address": "2338 Lemay Ferry Rd, St. Louis, MO 63125",
+    "city": "St. Louis",
+    "state": "Missouri",
+    "state_code": "MO",
+    "phone": "314-339-7732",
+    "website": "https://www.abspectrum.org/st-louis/",
+    "recommended": true,
+    "claimed": true
+  },
+  {
     "name": "Carrie L. Mosley, MS CCC-SLP",
     "care_type": "Speech pathologist",
     "address": "Rehabilitation Institute of St. Louis 4455 Duncan Avenue St. Louis, MO 63110 Floor:, 1, St. Louis, MO 63110",
